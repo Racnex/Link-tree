@@ -1,0 +1,18 @@
+{
+  "mods": [
+    {
+      "id": "3098c39e-8fac-4665-a64c-cb3c367a97c6",
+      "title": "Biome",
+      "description": "Test",
+      "link": "https://google.com",
+      "image": "assets/mods/test.png"
+    },
+    {
+      "id": "biome-teller",
+      "title": "Biome Teller",
+      "description": "A small Bedrock utility that tells you which biome you are currently exploring. Add the full description and details whenever you're ready.",
+      "image": "assets/mods/biome.webp",
+      "link": "https://example.com"
+    }
+  ]
+}
