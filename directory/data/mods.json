@@ -1,6 +1,13 @@
 {
   "mods": [
     {
+      "id": "b18c9e9f-ff21-4f45-91d2-ffc7774b21d5",
+      "title": "Crosshair Indicator UI",
+      "description": "No need to quit worlds to change the crosshair colour.Just change colour in world. Crosshair Indicator UI is here to make that a thing of the past!",
+      "link": "https://www.curseforge.com/minecraft-bedrock/texture-packs/crosshair-indicator-ui",
+      "image": "assets/mods/crosshair.png"
+    },
+    {
       "id": "3098c39e-8fac-4665-a64c-cb3c367a97c6",
       "title": "Biome",
       "description": "Test",
